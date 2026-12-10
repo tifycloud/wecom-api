@@ -166,7 +166,7 @@ with requests.get("http://127.0.0.1:18080/api/events/stream", stream=True) as re
 欢迎通过以下方式联系我们（请注明来意：`GitHub + 企微网关`）：
 
 - **GitHub Issues**：欢迎在仓库提交需求与场景反馈
-- **Telegram 交流群 / 体验获取**：[点击加入 WeCom AI Gateway Telegram 交流群](https://t.me/+zucnTWFQ7fQ4YmM1)（`https://t.me/+zucnTWFQ7fQ4YmM1`）
+- **Telegram 联系 / 体验获取**：[点击联系 @qianmosoft](https://t.me/qianmosoft)（`https://t.me/qianmosoft`）
 
 ---
 
