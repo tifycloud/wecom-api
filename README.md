@@ -150,12 +150,6 @@ with requests.get("http://127.0.0.1:18080/api/events/stream", stream=True) as re
 
 ---
 
-## 🔗 关联项目
-
-- 👉 **需要个人微信（WeChat 4.2.1.11）接口网关？** 请移步姐妹项目：**[tifycloud/wechat-api](https://github.com/tifycloud/wechat-api)**
-
----
-
 ## 📩 获取体验与商务合作
 
 本项目仓库仅公开标准化接口契约与接入示例，如需获取：
